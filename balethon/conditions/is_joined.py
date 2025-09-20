@@ -11,7 +11,7 @@ class IsJoined(Condition):
         ChatMemberStatus.MEMBER,
         ChatMemberStatus.ADMINISTRATOR,
         ChatMemberStatus.CREATOR,
-        ChatMemberStatus.RESTRICTED
+        ChatMemberStatus.RESTRICTED,
     )
 
     def __init__(
